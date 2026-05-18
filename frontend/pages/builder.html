@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Builder - jobPakka</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap)" rel="stylesheet">
+    <link rel="stylesheet" href="[cdnjs.cloudflare.com](https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css)">
+    <style>
+        .tag-remove {
+            background: none;
+            border: none;
+            cursor: pointer;
+            margin-left: 0.25rem;
+            font-size: 1rem;
+            line-height: 1;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">
+                <i class="fas fa-file-alt"></i>
+                <span>jobPakka</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="builder.html" class="active">Build Resume</a></li>
+                <li><a href="analyzer.html">Analyze Resume</a></li>
+            </ul>
+            <div class="nav-user" id="navUser">
+                <a href="dashboard.html" class="btn btn-outline">
+                    <i class="fas fa-user"></i> Dashboard
+                </a>
+                <button class="btn btn-ghost" id="logoutBtn">Logout</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="builder-container">
+        <div class="builder-header">
+            <div class="builder-header-content">
+                <h2>Resume Builder</h2>
+                <div class="flex gap-2">
+                    <button id="saveResume" class="btn btn-outline">
+                        <i class="fas fa-save"></i> Save
+                    </button>
+                    <button id="analyzeResume" class="btn btn-secondary">
+                        <i class="fas fa-chart-bar"></i> Analyze
+                    </button>
+                    <button id="downloadResume" class="btn btn-primary">
+                        <i class="fas fa-download"></i> Download PDF
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="builder-content">
+            <!-- Form Section -->
+            <div class="builder-form" id="resumeBuilderForm">
+                <!-- Personal Information -->
+                <div class="section-title">
+                    <i class="fas fa-user"></i>
+                    Personal Information
+                </div>
+                <form id="personalInfoForm">
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                        <div class="form-group">
+                            <label class="form-label">Full Name *</label>
+                            <input type="text" name="name" class="form-input" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Email *</label>
+                            <input type="email" name="email" class="form-input" placeholder="john@example.com" required>
+                        </div>
+                    </div>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                        <div class="form-group">
+                            <label class="form-label">Phone</label>
+                            <input type="tel" name="phone" class="form-input" placeholder="+1 234 567 890">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Location</label>
+                            <input type="text" name="location" class="form-input" placeholder="City, Country">
+                        </div>
+                    </div>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                        <div class="form-group">
+                            <label class="form-label">LinkedIn</label>
+                            <input type="url" name="linkedin" class="form-input" placeholder="linkedin.com/in/yourname">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">GitHub</label>
+                            <input type="url" name="github" class="form-input" placeholder="github.com/yourname">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Professional Summary</label>
+                        <textarea name="summary" class="form-textarea" 
+                                  placeholder="Write a brief summary of your professional background and career goals..."></textarea>
+                    </div>
+                </form>
+
+                <!-- Skills -->
+                <div class="section-title mt-4">
+                    <i class="fas fa-tools"></i>
+                    Skills
+                </div>
+                <div class="form-group">
+                    <input type="text" id="skillsInput" class="form-input" 
+                           placeholder="Type a skill and press Enter">
+                    <div id="skillsContainer" class="keyword-tags mt-2"></div>
+                </div>
+
+                <!-- Education -->
+                <div class="section-title mt-4">
+                    <i class="fas fa-graduation-cap"></i>
+                    Education
+                </div>
+                <div id="educationContainer"></div>
+                <button type="button" id="addEducation" class="add-item-btn">
+                    <i class="fas fa-plus"></i> Add Education
+                </button>
+
+                <!-- Experience -->
+                <div class="section-title mt-4">
+                    <i class="fas fa-briefcase"></i>
+                    Work Experience
+                </div>
+                <div id="experienceContainer"></div>
+                <button type="button" id="addExperience" class="add-item-btn">
+                    <i class="fas fa-plus"></i> Add Experience
+                </button>
+
+                <!-- Projects -->
+                <div class="section-title mt-4">
+                    <i class="fas fa-project-diagram"></i>
+                    Projects
+                </div>
+                <div id="projectsContainer"></div>
+                <button type="button" id="addProject" class="add-item-btn">
+                    <i class="fas fa-plus"></i> Add Project
+                </button>
+
+                <!-- Certifications -->
+                <div class="section-title mt-4">
+                    <i class="fas fa-certificate"></i>
+                    Certifications
+                </div>
+                <div id="certificationsContainer"></div>
+                <button type="button" id="addCertification" class="add-item-btn">
+                    <i class="fas fa-plus"></i> Add Certification
+                </button>
+            </div>
+
+            <!-- Preview Section -->
+            <div class="builder-preview">
+                <h3 style="margin-bottom: 1rem;">Live Preview</h3>
+                <div id="resumePreview">
+                    <div class="resume-document">
+                        <h1>Your Name</h1>
+                        <div class="contact-info">your.email@example.com | +1 234 567 890</div>
+                        <p class="text-secondary text-center">Start filling in the form to see your resume preview</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <button class="theme-toggle" id="themeToggle" title="Toggle dark mode">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/app.js"></script>
+    <script src="../js/resume-builder.js"></script>
+</body>
+</html>

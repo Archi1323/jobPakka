@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Analyzer - jobPakka</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap)" rel="stylesheet">
+    <link rel="stylesheet" href="[cdnjs.cloudflare.com](https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css)">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">
+                <i class="fas fa-file-alt"></i>
+                <span>jobPakka</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="builder.html">Build Resume</a></li>
+                <li><a href="analyzer.html" class="active">Analyze Resume</a></li>
+            </ul>
+            <div class="nav-user" id="navUser">
+                <a href="dashboard.html" class="btn btn-outline">
+                    <i class="fas fa-user"></i> Dashboard
+                </a>
+                <button class="btn btn-ghost" id="logoutBtn">Logout</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="analyzer-container" id="analyzerPage">
+        <div class="analyzer-header">
+            <div class="analyzer-header-content">
+                <h1>AI Resume Analyzer</h1>
+                <p>Upload your resume and get instant ATS optimization feedback</p>
+            </div>
+        </div>
+
+        <div class="analyzer-content">
+            <div class="analyzer-grid">
+                <!-- Upload Section -->
+                <div>
+                    <div class="card mb-4">
+                        <div class="card-header">
+                            <h3>Upload Resume</h3>
+                        </div>
+                        <div class="card-body">
+                            <div class="file-upload" id="uploadDropZone">
+                                <input type="file" id="resumeFileInput" accept=".pdf,.doc,.docx" hidden>
+                                <div class="file-upload-icon">
+                                    <i class="fas fa-cloud-upload-alt"></i>
+                                </div>
+                                <p class="file-upload-text">
+                                    Drag & drop your resume here or <span>browse</span>
+                                </p>
+                                <p class="text-muted mt-2">Supports PDF, DOC, DOCX (Max 16MB)</p>
+                            </div>
+                            <div id="uploadStatus" class="mt-3"></div>
+                        </div>
+                    </div>
+
+                    <div class="card mb-4">
+                        <div class="card-header">
+                            <h3>Or Select Existing Resume</h3>
+                        </div>
+                        <div class="card-body">
+                            <select id="resumeSelect" class="form-select">
+                                <option value="">Select a resume...</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div id="parsedPreview"></div>
+
+                    <div class="card mb-4">
+                        <div class="card-header">
+                            <h3>Job Description (Optional)</h3>
+                        </div>
+                        <div class="card-body">
+                            <textarea id="jobDescription" class="form-textarea" rows="6"
+                                      placeholder="Paste the job description here to get tailored suggestions and keyword matching..."></textarea>
+                            <div class="flex gap-2 mt-3">
+                                <button id="analyzeBtn" class="btn btn-primary">
+                                    <i class="fas fa-search"></i> Analyze Resume
+                                </button>
+                                <button id="compareBtn" class="btn btn-secondary">
+                                    <i class="fas fa-balance-scale"></i> Compare with Job
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="comparisonResults" style="display: none;"></div>
+                </div>
+
+                <!-- Results Section -->
+                <div id="analysisResults" class="analysis-results" style="display: none;">
+                    <!-- Results will be dynamically inserted here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <button class="theme-toggle" id="themeToggle" title="Toggle dark mode">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/app.js"></script>
+    <script src="../js/resume-analyzer.js"></script>
+</body>
+</html>

@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jobPakka - AI Resume Builder & Reviewer</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap)" rel="stylesheet">
+    <link rel="stylesheet" href="[cdnjs.cloudflare.com](https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css)">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="/" class="logo">
+                <i class="fas fa-file-alt"></i>
+                <span>jobPakka</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="/">Home</a></li>
+                <li><a href="pages/builder.html">Build Resume</a></li>
+                <li><a href="pages/analyzer.html">Analyze Resume</a></li>
+                <li><a href="pages/about.html">About</a></li>
+            </ul>
+            <div class="nav-auth" id="navAuth">
+                <a href="pages/login.html" class="btn btn-outline">Login</a>
+                <a href="pages/register.html" class="btn btn-primary">Sign Up</a>
+            </div>
+            <div class="nav-user" id="navUser" style="display: none;">
+                <a href="pages/dashboard.html" class="btn btn-outline">
+                    <i class="fas fa-user"></i> Dashboard
+                </a>
+                <button class="btn btn-ghost" id="logoutBtn">Logout</button>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Build Your Perfect Resume with <span class="gradient-text">AI Power</span></h1>
+            <p>Create ATS-optimized resumes, get instant feedback, and land your dream job faster with our intelligent resume builder and analyzer.</p>
+            <div class="hero-buttons">
+                <a href="pages/builder.html" class="btn btn-primary btn-lg">
+                    <i class="fas fa-plus-circle"></i> Create Resume
+                </a>
+                <a href="pages/analyzer.html" class="btn btn-secondary btn-lg">
+                    <i class="fas fa-search"></i> Analyze Resume
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">10,000+</span>
+                    <span class="stat-label">Resumes Created</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">95%</span>
+                    <span class="stat-label">ATS Pass Rate</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">Job Offers</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="resume-preview-card">
+                <div class="preview-header">
+                    <div class="preview-dot red"></div>
+                    <div class="preview-dot yellow"></div>
+                    <div class="preview-dot green"></div>
+                </div>
+                <div class="preview-content">
+                    <div class="preview-line long"></div>
+                    <div class="preview-line medium"></div>
+                    <div class="preview-section">
+                        <div class="preview-line short"></div>
+                        <div class="preview-line long"></div>
+                        <div class="preview-line medium"></div>
+                    </div>
+                    <div class="preview-section">
+                        <div class="preview-line short"></div>
+                        <div class="preview-line long"></div>
+                    </div>
+                    <div class="ats-badge">
+                        <i class="fas fa-check-circle"></i>
+                        ATS Score: 92
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="section-header">
+            <h2>Why Choose jobPakka?</h2>
+            <p>Everything you need to create a job-winning resume</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <h3>AI-Powered Analysis</h3>
+                <p>Get intelligent suggestions to improve your resume based on industry standards and ATS requirements.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h3>ATS Score Tracking</h3>
+                <p>Know exactly how your resume will perform with Applicant Tracking Systems before you apply.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-magic"></i>
+                </div>
+                <h3>Smart Builder</h3>
+                <p>Easy-to-use form-based resume builder with professional templates optimized for success.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-spell-check"></i>
+                </div>
+                <h3>Grammar Check</h3>
+                <p>Automatic grammar and spelling correction to ensure your resume is error-free.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-key"></i>
+                </div>
+                <h3>Keyword Optimization</h3>
+                <p>Match your resume to job descriptions with intelligent keyword suggestions.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-download"></i>
+                </div>
+                <h3>PDF Export</h3>
+                <p>Download your polished resume as a professional PDF ready for applications.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="section-header">
+            <h2>How It Works</h2>
+            <p>Three simple steps to your perfect resume</p>
+        </div>
+        <div class="steps">
+            <div class="step">
+                <div class="step-number">1</div>
+                <div class="step-content">
+                    <h3>Create or Upload</h3>
+                    <p>Build your resume from scratch or upload an existing one for analysis.</p>
+                </div>
+            </div>
+            <div class="step-arrow">
+                <i class="fas fa-arrow-right"></i>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                    <h3>AI Analysis</h3>
+                    <p>Our AI analyzes your resume for ATS compatibility, keywords, and improvements.</p>
+                </div>
+            </div>
+            <div class="step-arrow">
+                <i class="fas fa-arrow-right"></i>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <div class="step-content">
+                    <h3>Download & Apply</h3>
+                    <p>Make improvements, download your optimized resume, and start applying!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="cta-content">
+            <h2>Ready to Land Your Dream Job?</h2>
+            <p>Join thousands of job seekers who have improved their resumes with jobPakka</p>
+            <a href="pages/register.html" class="btn btn-primary btn-lg">
+                Get Started Free <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="/" class="logo">
+                    <i class="fas fa-file-alt"></i>
+                    <span>jobPakka</span>
+                </a>
+                <p>AI-powered resume builder and analyzer to help you land your dream job.</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h4>Product</h4>
+                    <a href="pages/builder.html">Resume Builder</a>
+                    <a href="pages/analyzer.html">Resume Analyzer</a>
+                    <a href="#">Templates</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <a href="pages/about.html">About Us</a>
+                    <a href="#">Contact</a>
+                    <a href="#">Careers</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <a href="#">Help Center</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 jobPakka. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Theme Toggle -->
+    <button class="theme-toggle" id="themeToggle" title="Toggle dark mode">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/app.js"></script>
+	<script>
+async function test() {
+    let res = await fetch("http://127.0.0.1:5000/api/auth/login", {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({
+            email: "test@test.com",
+            password: "1234567890"
+        })
+    });
+    let data = await res.json();
+    alert(JSON.stringify(data));
+}
+</script>
+
+<button onclick="test()">Test Login</button>
+</body>
+</html>

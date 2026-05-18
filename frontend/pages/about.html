@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - jobPakka</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap)" rel="stylesheet">
+    <link rel="stylesheet" href="[cdnjs.cloudflare.com](https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css)">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">
+                <i class="fas fa-file-alt"></i>
+                <span>jobPakka</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="builder.html">Build Resume</a></li>
+                <li><a href="analyzer.html">Analyze Resume</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+            </ul>
+            <div class="nav-auth" id="navAuth">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="register.html" class="btn btn-primary">Sign Up</a>
+            </div>
+            <div class="nav-user" id="navUser" style="display: none;">
+                <a href="dashboard.html" class="btn btn-outline">
+                    <i class="fas fa-user"></i> Dashboard
+                </a>
+                <button class="btn btn-ghost" id="logoutBtn">Logout</button>
+            </div>
+        </div>
+    </nav>
+
+    <main style="padding-top: 6rem;">
+        <section style="max-width: 800px; margin: 0 auto; padding: 2rem;">
+            <h1 style="margin-bottom: 1.5rem;">About jobPakka</h1>
+            
+            <div class="card mb-4">
+                <div class="card-body">
+                    <h2 style="margin-bottom: 1rem;">Our Mission</h2>
+                    <p style="color: var(--text-secondary); line-height: 1.8;">
+                        jobPakka was created with a simple goal: to help job seekers create resumes that get noticed. 
+                        In today's competitive job market, your resume needs to pass through Applicant Tracking Systems (ATS) 
+                        before it even reaches a human recruiter. We use AI technology to help you optimize your resume 
+                        for both ATS systems and human readers.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card mb-4">
+                <div class="card-body">
+                    <h2 style="margin-bottom: 1rem;">How It Works</h2>
+                    <div class="steps" style="flex-direction: column; gap: 1.5rem; align-items: stretch;">
+                        <div style="display: flex; gap: 1rem; align-items: flex-start;">
+                            <div class="step-number" style="flex-shrink: 0;">1</div>
+                            <div>
+                                <h3>Create or Upload</h3>
+                                <p style="color: var(--text-secondary);">
+                                    Use our intuitive builder to create a new resume, or upload an existing one in PDF or Word format.
+                                </p>
+                            </div>
+                        </div>
+                        <div style="display: flex; gap: 1rem; align-items: flex-start;">
+                            <div class="step-number" style="flex-shrink: 0;">2</div>
+                            <div>
+                                <h3>AI Analysis</h3>
+                                <p style="color: var(--text-secondary);">
+                                    Our AI analyzes your resume for ATS compatibility, keyword optimization, grammar, and formatting issues.
+                                </p>
+                            </div>
+                        </div>
+                        <div style="display: flex; gap: 1rem; align-items: flex-start;">
+                            <div class="step-number" style="flex-shrink: 0;">3</div>
+                            <div>
+                                <h3>Improve & Download</h3>
+                                <p style="color: var(--text-secondary);">
+                                    Apply the suggestions, improve your ATS score, and download your optimized resume as a professional PDF.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mb-4">
+                <div class="card-body">
+                    <h2 style="margin-bottom: 1rem;">Key Features</h2>
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="padding: 0.75rem 0; display: flex; gap: 0.75rem; border-bottom: 1px solid var(--border-color);">
+                            <i class="fas fa-check-circle" style="color: var(--secondary); margin-top: 0.25rem;"></i>
+                            <div>
+                                <strong>ATS Score Analysis</strong>
+                                <p style="color: var(--text-secondary); margin-top: 0.25rem;">Get a score from 0-100 showing how well your resume will perform with ATS systems.</p>
+                            </div>
+                        </li>
+                        <li style="padding: 0.75rem 0; display: flex; gap: 0.75rem; border-bottom: 1px solid var(--border-color);">
+                            <i class="fas fa-check-circle" style="color: var(--secondary); margin-top: 0.25rem;"></i>
+                            <div>
+                                <strong>Keyword Optimization</strong>
+                                <p style="color: var(--text-secondary); margin-top: 0.25rem;">Identify missing keywords and get suggestions based on your target job description.</p>
+                            </div>
+                        </li>
+                        <li style="padding: 0.75rem 0; display: flex; gap: 0.75rem; border-bottom: 1px solid var(--border-color);">
+                            <i class="fas fa-check-circle" style="color: var(--secondary); margin-top: 0.25rem;"></i>
+                            <div>
+                                <strong>Grammar & Spelling Check</strong>
+                                <p style="color: var(--text-secondary); margin-top: 0.25rem;">Catch errors that could cost you the job with our integrated grammar checker.</p>
+                            </div>
+                        </li>
+                        <li style="padding: 0.75rem 0; display: flex; gap: 0.75rem;">
+                            <i class="fas fa-check-circle" style="color: var(--secondary); margin-top: 0.25rem;"></i>
+                            <div>
+                                <strong>Professional Templates</strong>
+                                <p style="color: var(--text-secondary); margin-top: 0.25rem;">ATS-friendly templates that look great and parse correctly.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-body text-center">
+                    <h2 style="margin-bottom: 1rem;">Ready to Get Started?</h2>
+                    <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">
+                        Create your optimized resume today and increase your chances of landing your dream job.
+                    </p>
+                    <a href="register.html" class="btn btn-primary btn-lg">
+                        Get Started Free <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p>&copy; 2024 jobPakka. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button class="theme-toggle" id="themeToggle" title="Toggle dark mode">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/app.js"></script>
+</body>
+</html>
