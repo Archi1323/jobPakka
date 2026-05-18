@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # jobPakka - AI Resume Builder & Reviewer
 
 An AI-powered web application that helps job seekers build, upload, analyze, and improve resumes with ATS (Applicant Tracking System) optimization.
@@ -40,3 +41,7 @@ An AI-powered web application that helps job seekers build, upload, analyze, and
 ```bash
 git clone [github.com](https://github.com/yourusername/jobpakka.git)
 cd jobpakka
+=======
+# jobPakka
+jobPakka is an AI-powered web application that helps students and job seekers create professional, ATS-friendly resumes easily. It provides resume generation, AI-based feedback, secure user authentication, and smart suggestions using React.js, Flask, and MongoDB to improve resume quality and career preparation efficiently.
+>>>>>>> 342da256314b8e73435240e989a80964d54ff63d
